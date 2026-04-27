@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "paho.mqtt.c-1.3.15.tar.gz",
+      "gost12": "645a43d4ec244950b5f6c13cfb7ec8cbbc01f6858b90011b33dd08788b39f3a7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "paho.mqtt.c-1.3.15.tar.gz",
+      "remote_url": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz",
+      "sha256": "60ce2cfdc146fcb81c621cb8b45874d2eb1d4693105d048f60e31b8f3468be90",
+      "size": 1163925,
+      "token": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz",
+      "wanted": "paho.mqtt.c-1.3.15.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "paho-c",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.3.15-1",
+    "name": "paho-c",
+    "release": "1",
+    "version": "1.3.15"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "paho-c.spec",
+    "gost12": "df1662ae28601fb16b303242852e87d6ce7d5602e4045152f02f1d01d51ff321",
+    "preprocessed_sha256": "c44bdaf1ef5c1fbbf67320003e2f630adc33be784c20f26a231d803bb97e621f",
+    "sha256": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
+  }
+}

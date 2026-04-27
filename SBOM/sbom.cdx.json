@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://eclipse.org/paho/clients/c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND EPL-2.0"
+          }
+        }
+      ],
+      "name": "paho-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "paho-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "25bda01b58ab0724b5dff84e20635caca9ede1786cd7c1d61fc8d3b8b0ae6d15"
+        }
+      ],
+      "purl": "pkg:rpm/paho-c@1.3.15-1",
+      "type": "library",
+      "version": "1.3.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60ce2cfdc146fcb81c621cb8b45874d2eb1d4693105d048f60e31b8f3468be90"
+        }
+      ],
+      "name": "paho.mqtt.c-1.3.15.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "paho.mqtt.c-1.3.15.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://eclipse.org/paho/clients/c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND EPL-2.0"
+          }
+        }
+      ],
+      "name": "paho-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "paho-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "25bda01b58ab0724b5dff84e20635caca9ede1786cd7c1d61fc8d3b8b0ae6d15"
+        }
+      ],
+      "purl": "pkg:rpm/paho-c@1.3.15-1",
+      "type": "library",
+      "version": "1.3.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
