@@ -1,5 +1,5 @@
 Name:           paho-c
-Version:        1.3.15
+Version:        1.3.16
 Release:        1%{?dist}
 Summary:        MQTT client library written in C
 Summary(ru):    Клиентская библиотека MQTT, написанная на языке C
@@ -80,5 +80,12 @@ applications that use the Paho MQTT C client library.
 %{_libdir}/cmake/eclipse-paho-mqtt-c/
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 1.3.16-1
+- EN: - Update paho-c to 1.3.16.
+- Upstream notes: minimum CMake raised to 3.12, TCP_NODELAY enabled by default, and connect-latency improvements.
+- RU: - Обновление paho-c до 1.3.16.
+- Изменения upstream: минимальная версия CMake повышена до 3.12, TCP_NODELAY включён по умолчанию, улучшена задержка подключения.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 1.3.13-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
