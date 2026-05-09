@@ -17,7 +17,7 @@
       "openssl-devel"
     ],
     "Requires": [
-      "paho-c = 1.3.15-1"
+      "paho-c = 1.3.16-1"
     ]
   },
   "generator": {
@@ -26,7 +26,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/paho-c@1.3.15-1"
+    "purl_rpm": "pkg:rpm/paho-c@1.3.16-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -36,13 +36,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "25bda01b58ab0724b5dff84e20635caca9ede1786cd7c1d61fc8d3b8b0ae6d15",
+  "lock_sha256": "1eaef218655b4b13383ecddbd5dc3b13141f27e8614e84f13c435015e028080f",
   "metadata_format": 2,
   "package_dir": "paho-c",
   "package_dir_policy": "spec-basename",
@@ -64,16 +64,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "paho.mqtt.c-1.3.15.tar.gz",
-        "gost12": "645a43d4ec244950b5f6c13cfb7ec8cbbc01f6858b90011b33dd08788b39f3a7",
+        "dst_name": "paho.mqtt.c-1.3.16.tar.gz",
+        "gost12": "5223a0a9c17f7c6535795c53f2bff091afbd88c2ae5935921647bf9dd805a816",
         "index": 0,
         "kind": "Source",
-        "pool_path": "paho.mqtt.c-1.3.15.tar.gz",
-        "remote_url": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz",
-        "sha256": "60ce2cfdc146fcb81c621cb8b45874d2eb1d4693105d048f60e31b8f3468be90",
-        "size": 1163925,
-        "token": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz",
-        "wanted": "paho.mqtt.c-1.3.15.tar.gz"
+        "pool_path": "paho.mqtt.c-1.3.16.tar.gz",
+        "remote_url": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.16/paho.mqtt.c-1.3.16.tar.gz",
+        "sha256": "8b960f51edc7e03507637d987882bc486d8f4be6e79431bf99e2763344fd14c5",
+        "size": 1166432,
+        "token": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.16/paho.mqtt.c-1.3.16.tar.gz",
+        "wanted": "paho.mqtt.c-1.3.16.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -82,16 +82,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.3.15-1",
-    "gost12": "df1662ae28601fb16b303242852e87d6ce7d5602e4045152f02f1d01d51ff321",
+    "evr": "1.3.16-1",
+    "gost12": "a2753f052e8903a4e9e5fa10d35c626031532d72d71abe668087a529ea865c37",
     "license": "BSD-3-Clause AND EPL-2.0",
     "name_tag": "paho-c",
-    "preprocessed_sha256": "c44bdaf1ef5c1fbbf67320003e2f630adc33be784c20f26a231d803bb97e621f",
+    "preprocessed_sha256": "82e5daeb5715efa6c4cab5b69870d7124bcc61c3d9c4e2218030656e75818d09",
     "release": "1",
-    "sha256": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70",
+    "sha256": "ee0226b426044cfa2172b7f2e95f5eeea6eaf11b5d22774ba87611d9262864d4",
     "summary": "MQTT client library written in C",
     "url": "https://eclipse.org/paho/clients/c",
-    "version": "1.3.15"
+    "version": "1.3.16"
   },
   "upstream_hints": {
     "github": [

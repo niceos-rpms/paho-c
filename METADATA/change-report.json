@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:paho.mqtt.c-1.3.16.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "paho-c",
     "package_fields": {
@@ -10,8 +16,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "1.3.15-1",
-        "old": "1.3.15-1"
+        "new": "1.3.16-1",
+        "old": "1.3.16-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "1.3.15",
+        "changed": true,
+        "new": "1.3.16",
         "old": "1.3.15"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "paho.mqtt.c-1.3.16.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "paho.mqtt.c-1.3.15.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70",
+      "changed_vs_lock": true,
+      "dst_sha256": "ee0226b426044cfa2172b7f2e95f5eeea6eaf11b5d22774ba87611d9262864d4",
       "exists_in_core": true,
-      "new_sha256": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70",
+      "new_sha256": "ee0226b426044cfa2172b7f2e95f5eeea6eaf11b5d22774ba87611d9262864d4",
       "old_lock_sha256": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
     },
     "spec_file": "paho-c.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "paho-c",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260509T161820Z"
 }

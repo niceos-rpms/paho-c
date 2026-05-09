@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.3.15-1"
+          "value": "1.3.16-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
+          "value": "ee0226b426044cfa2172b7f2e95f5eeea6eaf11b5d22774ba87611d9262864d4"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "25bda01b58ab0724b5dff84e20635caca9ede1786cd7c1d61fc8d3b8b0ae6d15"
+          "value": "1eaef218655b4b13383ecddbd5dc3b13141f27e8614e84f13c435015e028080f"
         }
       ],
-      "purl": "pkg:rpm/paho-c@1.3.15-1",
+      "purl": "pkg:rpm/paho-c@1.3.16-1",
       "type": "library",
-      "version": "1.3.15-1"
+      "version": "1.3.16-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "60ce2cfdc146fcb81c621cb8b45874d2eb1d4693105d048f60e31b8f3468be90"
+          "content": "8b960f51edc7e03507637d987882bc486d8f4be6e79431bf99e2763344fd14c5"
         }
       ],
-      "name": "paho.mqtt.c-1.3.15.tar.gz",
+      "name": "paho.mqtt.c-1.3.16.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.15/paho.mqtt.c-1.3.15.tar.gz"
+          "value": "https://github.com/eclipse/paho.mqtt.c/archive/v1.3.16/paho.mqtt.c-1.3.16.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "paho.mqtt.c-1.3.15.tar.gz"
+          "value": "paho.mqtt.c-1.3.16.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.3.15-1"
+          "value": "1.3.16-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b64c33a21a30378169bc50ec31d8f8d6f3f5ece060c12b372dc40a8c86b11d70"
+          "value": "ee0226b426044cfa2172b7f2e95f5eeea6eaf11b5d22774ba87611d9262864d4"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "25bda01b58ab0724b5dff84e20635caca9ede1786cd7c1d61fc8d3b8b0ae6d15"
+          "value": "1eaef218655b4b13383ecddbd5dc3b13141f27e8614e84f13c435015e028080f"
         }
       ],
-      "purl": "pkg:rpm/paho-c@1.3.15-1",
+      "purl": "pkg:rpm/paho-c@1.3.16-1",
       "type": "library",
-      "version": "1.3.15-1"
+      "version": "1.3.16-1"
     },
     "tools": [
       {
